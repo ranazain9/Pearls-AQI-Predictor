@@ -4,7 +4,7 @@
     "region": "Punjab",
     "country": "Pakistan"
   },
-  "updated_at": "2026-12-05T02:25:35Z",
+  "updated_at": "2026-12-05T11:04:41Z",
   "data_note": "Powered by Best Model: D1: Xgboost, D2: Xgboost, D3: Xgboost \u00b7 via src pipeline",
   "current": {
     "aqi": 217.0,
@@ -126,231 +126,231 @@
     {
       "horizon": "24h",
       "day": "Day 1",
-      "predicted_aqi": 195.3,
-      "predicted_pm25": 141.25,
-      "rmse_aqi": 19.4,
+      "predicted_aqi": 192.8,
+      "predicted_pm25": 136.43,
+      "rmse_aqi": 19.1,
       "features": [
         {
           "name": "Current AQI",
-          "val": 31.92
+          "val": 28.75
         },
         {
           "name": "PM2.5",
-          "val": 17.95
-        },
-        {
-          "name": "AQI Change Rate",
-          "val": -5.68
+          "val": 19.65
         },
         {
           "name": "Ozone (O\u2083)",
-          "val": -4.75
+          "val": -5.1
+        },
+        {
+          "name": "AQI Change Rate",
+          "val": -3.74
         },
         {
           "name": "Pressure",
-          "val": 3.04
-        },
-        {
-          "name": "Week of Year",
-          "val": 2.36
+          "val": 2.47
         },
         {
           "name": "Sulfur Dioxide (SO\u2082)",
-          "val": 1.81
-        },
-        {
-          "name": "Carbon Monoxide (CO)",
-          "val": 1.76
+          "val": 2.22
         },
         {
           "name": "Humidity",
-          "val": -1.3
-        },
-        {
-          "name": "PM10",
-          "val": -1.22
-        },
-        {
-          "name": "Temperature",
-          "val": -0.95
-        },
-        {
-          "name": "Nitrogen Dioxide (NO\u2082)",
-          "val": -0.64
-        },
-        {
-          "name": "Month",
-          "val": 0.47
-        },
-        {
-          "name": "Day of Week",
-          "val": -0.39
-        },
-        {
-          "name": "Nitric Oxide (NO)",
-          "val": -0.34
-        },
-        {
-          "name": "Hour of Day",
-          "val": 0.31
+          "val": -1.86
         },
         {
           "name": "Day",
-          "val": -0.3
+          "val": -1.85
+        },
+        {
+          "name": "Month",
+          "val": 1.82
+        },
+        {
+          "name": "Carbon Monoxide (CO)",
+          "val": 1.71
+        },
+        {
+          "name": "PM10",
+          "val": -0.81
+        },
+        {
+          "name": "Temperature",
+          "val": -0.71
+        },
+        {
+          "name": "Day of Week",
+          "val": -0.64
+        },
+        {
+          "name": "Week of Year",
+          "val": 0.37
+        },
+        {
+          "name": "Nitrogen Dioxide (NO\u2082)",
+          "val": -0.25
+        },
+        {
+          "name": "Hour of Day",
+          "val": -0.18
+        },
+        {
+          "name": "Nitric Oxide (NO)",
+          "val": -0.15
         }
       ]
     },
     {
       "horizon": "48h",
       "day": "Day 2",
-      "predicted_aqi": 190.1,
-      "predicted_pm25": 131.19,
-      "rmse_aqi": 23.1,
+      "predicted_aqi": 187.4,
+      "predicted_pm25": 125.91,
+      "rmse_aqi": 22.1,
       "features": [
         {
           "name": "Current AQI",
-          "val": 25.19
-        },
-        {
-          "name": "PM2.5",
-          "val": 9.51
+          "val": 26.08
         },
         {
           "name": "Week of Year",
-          "val": 9.44
+          "val": 9.25
+        },
+        {
+          "name": "PM2.5",
+          "val": 7.01
         },
         {
           "name": "Month",
-          "val": 5.01
-        },
-        {
-          "name": "AQI Change Rate",
-          "val": -3.34
+          "val": 5.47
         },
         {
           "name": "Day",
-          "val": -3.04
+          "val": -4.61
         },
         {
-          "name": "PM10",
-          "val": -2.5
-        },
-        {
-          "name": "Humidity",
-          "val": -2.39
+          "name": "AQI Change Rate",
+          "val": -3.1
         },
         {
           "name": "Pressure",
-          "val": 2.38
+          "val": 2.21
         },
         {
-          "name": "Temperature",
-          "val": -1.49
+          "name": "PM10",
+          "val": -2.18
         },
         {
           "name": "Carbon Monoxide (CO)",
-          "val": 1.37
+          "val": 1.85
         },
         {
-          "name": "Ozone (O\u2083)",
-          "val": -0.65
+          "name": "Humidity",
+          "val": -1.75
         },
         {
-          "name": "Hour of Day",
-          "val": -0.6
-        },
-        {
-          "name": "Nitrogen Dioxide (NO\u2082)",
-          "val": 0.34
-        },
-        {
-          "name": "Sulfur Dioxide (SO\u2082)",
-          "val": -0.27
-        },
-        {
-          "name": "Nitric Oxide (NO)",
-          "val": -0.06
+          "name": "Temperature",
+          "val": -1.28
         },
         {
           "name": "Day of Week",
-          "val": -0.0
+          "val": -1.26
+        },
+        {
+          "name": "Ozone (O\u2083)",
+          "val": -1.08
+        },
+        {
+          "name": "Hour of Day",
+          "val": -0.78
+        },
+        {
+          "name": "Sulfur Dioxide (SO\u2082)",
+          "val": 0.17
+        },
+        {
+          "name": "Nitrogen Dioxide (NO\u2082)",
+          "val": 0.14
+        },
+        {
+          "name": "Nitric Oxide (NO)",
+          "val": 0.04
         }
       ]
     },
     {
       "horizon": "72h",
       "day": "Day 3",
-      "predicted_aqi": 182.2,
-      "predicted_pm25": 115.98,
-      "rmse_aqi": 23.3,
+      "predicted_aqi": 177.6,
+      "predicted_pm25": 107.1,
+      "rmse_aqi": 22.7,
       "features": [
         {
           "name": "Current AQI",
-          "val": 27.32
+          "val": 23.86
         },
         {
           "name": "Week of Year",
-          "val": 15.97
+          "val": 16.14
         },
         {
           "name": "Day of Week",
-          "val": -6.93
+          "val": -7.36
         },
         {
           "name": "Humidity",
-          "val": -4.19
-        },
-        {
-          "name": "PM10",
-          "val": -1.19
-        },
-        {
-          "name": "Temperature",
-          "val": -1.17
-        },
-        {
-          "name": "Carbon Monoxide (CO)",
-          "val": 1.12
-        },
-        {
-          "name": "Pressure",
-          "val": 0.92
+          "val": -2.66
         },
         {
           "name": "PM2.5",
-          "val": 0.87
+          "val": 2.37
         },
         {
-          "name": "Ozone (O\u2083)",
-          "val": -0.63
-        },
-        {
-          "name": "Month",
-          "val": -0.55
-        },
-        {
-          "name": "AQI Change Rate",
-          "val": -0.42
+          "name": "Temperature",
+          "val": -1.75
         },
         {
           "name": "Day",
-          "val": 0.38
+          "val": -1.48
         },
         {
-          "name": "Nitric Oxide (NO)",
-          "val": -0.2
+          "name": "Month",
+          "val": -1.3
         },
         {
-          "name": "Sulfur Dioxide (SO\u2082)",
-          "val": 0.07
+          "name": "Pressure",
+          "val": 1.22
+        },
+        {
+          "name": "PM10",
+          "val": -1.09
+        },
+        {
+          "name": "Carbon Monoxide (CO)",
+          "val": 1.04
         },
         {
           "name": "Hour of Day",
+          "val": -0.83
+        },
+        {
+          "name": "Ozone (O\u2083)",
+          "val": -0.71
+        },
+        {
+          "name": "Sulfur Dioxide (SO\u2082)",
+          "val": -0.42
+        },
+        {
+          "name": "AQI Change Rate",
+          "val": -0.15
+        },
+        {
+          "name": "Nitric Oxide (NO)",
           "val": -0.03
         },
         {
           "name": "Nitrogen Dioxide (NO\u2082)",
-          "val": 0.02
+          "val": -0.02
         }
       ]
     }
@@ -358,440 +358,440 @@
   "forecast_hourly": [
     {
       "timestamp": "2026-12-05T03:00:00",
-      "predicted_pm25": 141.25,
-      "predicted_aqi": 195.3,
+      "predicted_pm25": 136.43,
+      "predicted_aqi": 192.8,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-05T04:00:00",
-      "predicted_pm25": 141.25,
-      "predicted_aqi": 195.3,
+      "predicted_pm25": 136.43,
+      "predicted_aqi": 192.8,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-05T05:00:00",
-      "predicted_pm25": 141.25,
-      "predicted_aqi": 195.3,
+      "predicted_pm25": 136.43,
+      "predicted_aqi": 192.8,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-05T06:00:00",
-      "predicted_pm25": 141.25,
-      "predicted_aqi": 195.3,
+      "predicted_pm25": 136.43,
+      "predicted_aqi": 192.8,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-05T07:00:00",
-      "predicted_pm25": 141.25,
-      "predicted_aqi": 195.3,
+      "predicted_pm25": 136.43,
+      "predicted_aqi": 192.8,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-05T08:00:00",
-      "predicted_pm25": 141.25,
-      "predicted_aqi": 195.3,
+      "predicted_pm25": 136.43,
+      "predicted_aqi": 192.8,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-05T09:00:00",
-      "predicted_pm25": 141.25,
-      "predicted_aqi": 195.3,
+      "predicted_pm25": 136.43,
+      "predicted_aqi": 192.8,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-05T10:00:00",
-      "predicted_pm25": 141.25,
-      "predicted_aqi": 195.3,
+      "predicted_pm25": 136.43,
+      "predicted_aqi": 192.8,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-05T11:00:00",
-      "predicted_pm25": 141.25,
-      "predicted_aqi": 195.3,
+      "predicted_pm25": 136.43,
+      "predicted_aqi": 192.8,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-05T12:00:00",
-      "predicted_pm25": 141.25,
-      "predicted_aqi": 195.3,
+      "predicted_pm25": 136.43,
+      "predicted_aqi": 192.8,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-05T13:00:00",
-      "predicted_pm25": 141.25,
-      "predicted_aqi": 195.3,
+      "predicted_pm25": 136.43,
+      "predicted_aqi": 192.8,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-05T14:00:00",
-      "predicted_pm25": 141.25,
-      "predicted_aqi": 195.3,
+      "predicted_pm25": 136.43,
+      "predicted_aqi": 192.8,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-05T15:00:00",
-      "predicted_pm25": 141.25,
-      "predicted_aqi": 195.3,
+      "predicted_pm25": 136.43,
+      "predicted_aqi": 192.8,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-05T16:00:00",
-      "predicted_pm25": 141.25,
-      "predicted_aqi": 195.3,
+      "predicted_pm25": 136.43,
+      "predicted_aqi": 192.8,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-05T17:00:00",
-      "predicted_pm25": 141.25,
-      "predicted_aqi": 195.3,
+      "predicted_pm25": 136.43,
+      "predicted_aqi": 192.8,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-05T18:00:00",
-      "predicted_pm25": 141.25,
-      "predicted_aqi": 195.3,
+      "predicted_pm25": 136.43,
+      "predicted_aqi": 192.8,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-05T19:00:00",
-      "predicted_pm25": 141.25,
-      "predicted_aqi": 195.3,
+      "predicted_pm25": 136.43,
+      "predicted_aqi": 192.8,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-05T20:00:00",
-      "predicted_pm25": 141.25,
-      "predicted_aqi": 195.3,
+      "predicted_pm25": 136.43,
+      "predicted_aqi": 192.8,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-05T21:00:00",
-      "predicted_pm25": 141.25,
-      "predicted_aqi": 195.3,
+      "predicted_pm25": 136.43,
+      "predicted_aqi": 192.8,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-05T22:00:00",
-      "predicted_pm25": 141.25,
-      "predicted_aqi": 195.3,
+      "predicted_pm25": 136.43,
+      "predicted_aqi": 192.8,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-05T23:00:00",
-      "predicted_pm25": 141.25,
-      "predicted_aqi": 195.3,
+      "predicted_pm25": 136.43,
+      "predicted_aqi": 192.8,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-06T00:00:00",
-      "predicted_pm25": 141.25,
-      "predicted_aqi": 195.3,
+      "predicted_pm25": 136.43,
+      "predicted_aqi": 192.8,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-06T01:00:00",
-      "predicted_pm25": 141.25,
-      "predicted_aqi": 195.3,
+      "predicted_pm25": 136.43,
+      "predicted_aqi": 192.8,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-06T02:00:00",
-      "predicted_pm25": 141.25,
-      "predicted_aqi": 195.3,
+      "predicted_pm25": 136.43,
+      "predicted_aqi": 192.8,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-06T03:00:00",
-      "predicted_pm25": 131.19,
-      "predicted_aqi": 190.1,
+      "predicted_pm25": 125.91,
+      "predicted_aqi": 187.4,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-06T04:00:00",
-      "predicted_pm25": 131.19,
-      "predicted_aqi": 190.1,
+      "predicted_pm25": 125.91,
+      "predicted_aqi": 187.4,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-06T05:00:00",
-      "predicted_pm25": 131.19,
-      "predicted_aqi": 190.1,
+      "predicted_pm25": 125.91,
+      "predicted_aqi": 187.4,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-06T06:00:00",
-      "predicted_pm25": 131.19,
-      "predicted_aqi": 190.1,
+      "predicted_pm25": 125.91,
+      "predicted_aqi": 187.4,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-06T07:00:00",
-      "predicted_pm25": 131.19,
-      "predicted_aqi": 190.1,
+      "predicted_pm25": 125.91,
+      "predicted_aqi": 187.4,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-06T08:00:00",
-      "predicted_pm25": 131.19,
-      "predicted_aqi": 190.1,
+      "predicted_pm25": 125.91,
+      "predicted_aqi": 187.4,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-06T09:00:00",
-      "predicted_pm25": 131.19,
-      "predicted_aqi": 190.1,
+      "predicted_pm25": 125.91,
+      "predicted_aqi": 187.4,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-06T10:00:00",
-      "predicted_pm25": 131.19,
-      "predicted_aqi": 190.1,
+      "predicted_pm25": 125.91,
+      "predicted_aqi": 187.4,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-06T11:00:00",
-      "predicted_pm25": 131.19,
-      "predicted_aqi": 190.1,
+      "predicted_pm25": 125.91,
+      "predicted_aqi": 187.4,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-06T12:00:00",
-      "predicted_pm25": 131.19,
-      "predicted_aqi": 190.1,
+      "predicted_pm25": 125.91,
+      "predicted_aqi": 187.4,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-06T13:00:00",
-      "predicted_pm25": 131.19,
-      "predicted_aqi": 190.1,
+      "predicted_pm25": 125.91,
+      "predicted_aqi": 187.4,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-06T14:00:00",
-      "predicted_pm25": 131.19,
-      "predicted_aqi": 190.1,
+      "predicted_pm25": 125.91,
+      "predicted_aqi": 187.4,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-06T15:00:00",
-      "predicted_pm25": 131.19,
-      "predicted_aqi": 190.1,
+      "predicted_pm25": 125.91,
+      "predicted_aqi": 187.4,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-06T16:00:00",
-      "predicted_pm25": 131.19,
-      "predicted_aqi": 190.1,
+      "predicted_pm25": 125.91,
+      "predicted_aqi": 187.4,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-06T17:00:00",
-      "predicted_pm25": 131.19,
-      "predicted_aqi": 190.1,
+      "predicted_pm25": 125.91,
+      "predicted_aqi": 187.4,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-06T18:00:00",
-      "predicted_pm25": 131.19,
-      "predicted_aqi": 190.1,
+      "predicted_pm25": 125.91,
+      "predicted_aqi": 187.4,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-06T19:00:00",
-      "predicted_pm25": 131.19,
-      "predicted_aqi": 190.1,
+      "predicted_pm25": 125.91,
+      "predicted_aqi": 187.4,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-06T20:00:00",
-      "predicted_pm25": 131.19,
-      "predicted_aqi": 190.1,
+      "predicted_pm25": 125.91,
+      "predicted_aqi": 187.4,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-06T21:00:00",
-      "predicted_pm25": 131.19,
-      "predicted_aqi": 190.1,
+      "predicted_pm25": 125.91,
+      "predicted_aqi": 187.4,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-06T22:00:00",
-      "predicted_pm25": 131.19,
-      "predicted_aqi": 190.1,
+      "predicted_pm25": 125.91,
+      "predicted_aqi": 187.4,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-06T23:00:00",
-      "predicted_pm25": 131.19,
-      "predicted_aqi": 190.1,
+      "predicted_pm25": 125.91,
+      "predicted_aqi": 187.4,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-07T00:00:00",
-      "predicted_pm25": 131.19,
-      "predicted_aqi": 190.1,
+      "predicted_pm25": 125.91,
+      "predicted_aqi": 187.4,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-07T01:00:00",
-      "predicted_pm25": 131.19,
-      "predicted_aqi": 190.1,
+      "predicted_pm25": 125.91,
+      "predicted_aqi": 187.4,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-07T02:00:00",
-      "predicted_pm25": 131.19,
-      "predicted_aqi": 190.1,
+      "predicted_pm25": 125.91,
+      "predicted_aqi": 187.4,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-07T03:00:00",
-      "predicted_pm25": 115.98,
-      "predicted_aqi": 182.2,
+      "predicted_pm25": 107.1,
+      "predicted_aqi": 177.6,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-07T04:00:00",
-      "predicted_pm25": 115.98,
-      "predicted_aqi": 182.2,
+      "predicted_pm25": 107.1,
+      "predicted_aqi": 177.6,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-07T05:00:00",
-      "predicted_pm25": 115.98,
-      "predicted_aqi": 182.2,
+      "predicted_pm25": 107.1,
+      "predicted_aqi": 177.6,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-07T06:00:00",
-      "predicted_pm25": 115.98,
-      "predicted_aqi": 182.2,
+      "predicted_pm25": 107.1,
+      "predicted_aqi": 177.6,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-07T07:00:00",
-      "predicted_pm25": 115.98,
-      "predicted_aqi": 182.2,
+      "predicted_pm25": 107.1,
+      "predicted_aqi": 177.6,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-07T08:00:00",
-      "predicted_pm25": 115.98,
-      "predicted_aqi": 182.2,
+      "predicted_pm25": 107.1,
+      "predicted_aqi": 177.6,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-07T09:00:00",
-      "predicted_pm25": 115.98,
-      "predicted_aqi": 182.2,
+      "predicted_pm25": 107.1,
+      "predicted_aqi": 177.6,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-07T10:00:00",
-      "predicted_pm25": 115.98,
-      "predicted_aqi": 182.2,
+      "predicted_pm25": 107.1,
+      "predicted_aqi": 177.6,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-07T11:00:00",
-      "predicted_pm25": 115.98,
-      "predicted_aqi": 182.2,
+      "predicted_pm25": 107.1,
+      "predicted_aqi": 177.6,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-07T12:00:00",
-      "predicted_pm25": 115.98,
-      "predicted_aqi": 182.2,
+      "predicted_pm25": 107.1,
+      "predicted_aqi": 177.6,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-07T13:00:00",
-      "predicted_pm25": 115.98,
-      "predicted_aqi": 182.2,
+      "predicted_pm25": 107.1,
+      "predicted_aqi": 177.6,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-07T14:00:00",
-      "predicted_pm25": 115.98,
-      "predicted_aqi": 182.2,
+      "predicted_pm25": 107.1,
+      "predicted_aqi": 177.6,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-07T15:00:00",
-      "predicted_pm25": 115.98,
-      "predicted_aqi": 182.2,
+      "predicted_pm25": 107.1,
+      "predicted_aqi": 177.6,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-07T16:00:00",
-      "predicted_pm25": 115.98,
-      "predicted_aqi": 182.2,
+      "predicted_pm25": 107.1,
+      "predicted_aqi": 177.6,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-07T17:00:00",
-      "predicted_pm25": 115.98,
-      "predicted_aqi": 182.2,
+      "predicted_pm25": 107.1,
+      "predicted_aqi": 177.6,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-07T18:00:00",
-      "predicted_pm25": 115.98,
-      "predicted_aqi": 182.2,
+      "predicted_pm25": 107.1,
+      "predicted_aqi": 177.6,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-07T19:00:00",
-      "predicted_pm25": 115.98,
-      "predicted_aqi": 182.2,
+      "predicted_pm25": 107.1,
+      "predicted_aqi": 177.6,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-07T20:00:00",
-      "predicted_pm25": 115.98,
-      "predicted_aqi": 182.2,
+      "predicted_pm25": 107.1,
+      "predicted_aqi": 177.6,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-07T21:00:00",
-      "predicted_pm25": 115.98,
-      "predicted_aqi": 182.2,
+      "predicted_pm25": 107.1,
+      "predicted_aqi": 177.6,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-07T22:00:00",
-      "predicted_pm25": 115.98,
-      "predicted_aqi": 182.2,
+      "predicted_pm25": 107.1,
+      "predicted_aqi": 177.6,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-07T23:00:00",
-      "predicted_pm25": 115.98,
-      "predicted_aqi": 182.2,
+      "predicted_pm25": 107.1,
+      "predicted_aqi": 177.6,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-08T00:00:00",
-      "predicted_pm25": 115.98,
-      "predicted_aqi": 182.2,
+      "predicted_pm25": 107.1,
+      "predicted_aqi": 177.6,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-08T01:00:00",
-      "predicted_pm25": 115.98,
-      "predicted_aqi": 182.2,
+      "predicted_pm25": 107.1,
+      "predicted_aqi": 177.6,
       "category": "Unhealthy"
     },
     {
       "timestamp": "2026-12-08T02:00:00",
-      "predicted_pm25": 115.98,
-      "predicted_aqi": 182.2,
+      "predicted_pm25": 107.1,
+      "predicted_aqi": 177.6,
       "category": "Unhealthy"
     }
   ],
   "rmse_by_horizon_aqi": {
-    "24": 19.4,
-    "48": 23.1,
-    "72": 23.3
+    "24": 19.1,
+    "48": 22.1,
+    "72": 22.7
   }
 }
